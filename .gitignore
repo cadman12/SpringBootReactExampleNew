@@ -1,0 +1,71 @@
+############################
+# OS
+############################
+.DS_Store
+Thumbs.db
+
+############################
+# IDE (STS4 / Eclipse 기반)
+############################
+.metadata/
+.settings/
+.project
+.classpath
+
+# IntelliJ / VSCode 같이 쓰는 경우 대비
+.idea/
+*.iml
+.vscode/
+
+############################
+# Logs
+############################
+*.log
+logs/
+
+############################
+# Spring Boot (Maven)
+############################
+MyProjectBack/target/
+MyProjectBack/*.log
+
+############################
+# Maven wrapper (선택)
+############################
+# 보통은 wrapper는 커밋함 → 주석 유지
+# MyProjectBack/.mvn/
+# MyProjectBack/mvnw
+# MyProjectBack/mvnw.cmd
+
+############################
+# Spring 환경파일
+############################
+#MyProjectBack/src/main/resources/application.properties
+MyProjectBack/src/main/resources/oauth2.properties
+
+############################
+# React
+############################
+myprojectfront/node_modules/
+myprojectfront/build/
+myprojectfront/dist/
+myprojectfront/.cache/
+
+############################
+# React env
+############################
+myprojectfront/.env
+myprojectfront/.env.*
+
+############################
+# Test & coverage
+############################
+coverage/
+
+############################
+# 기타
+############################
+*.class
+*.jar
+*.war
+*.zip
